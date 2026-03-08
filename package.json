@@ -1,0 +1,41 @@
+{
+  "name": "tg-digest",
+  "version": "1.0.0",
+  "description": "Fetch posts from your Telegram channels and get an AI-powered digest",
+  "main": "dist/index.js",
+  "bin": {
+    "tg-digest": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "telegram",
+    "digest",
+    "summarize",
+    "ai",
+    "llm",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "chalk": "^4.1.2",
+    "commander": "^13.1.0",
+    "input": "^1.0.1",
+    "openai": "^4.85.0",
+    "telegram": "^2.26.16"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "typescript": "^5.7.3"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ]
+}
