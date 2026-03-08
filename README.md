@@ -48,7 +48,7 @@ tg-digest run --provider openai --model gpt-4o
 tg-digest run --output digest.md
 
 # Send to Telegram DM
-tg-digest run --deliver telegram --target 555088775
+tg-digest run --deliver telegram --target YOUR_CHAT_ID
 
 # POST to webhook
 tg-digest run --deliver webhook --target https://example.com/hook
