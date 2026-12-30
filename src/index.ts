@@ -11,7 +11,7 @@ import { deliver } from "./deliver";
 const program = new Command();
 
 program
-  .name("tg-digest")
+  .name("telegram-channel-digest")
   .description("Fetch posts from your Telegram channels and get an AI-powered digest")
   .version("1.0.0");
 
@@ -75,7 +75,7 @@ program
       const dryRun = opts.dryRun as boolean;
 
       if (!quiet) {
-        console.error(chalk.bold("tg-digest") + chalk.gray(` — fetching last ${config.digest.hoursBack}h\n`));
+        console.error(chalk.bold("telegram-channel-digest") + chalk.gray(` - fetching last ${config.digest.hoursBack}h\n`));
       }
 
       // Connect and fetch

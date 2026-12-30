@@ -1,4 +1,4 @@
-# tg-digest
+# Telegram Channel Digest
 
 Fetch posts from your Telegram channels and get an AI-powered digest. Uses your Telegram user account (via GramJS) to read channel posts, then summarizes them with an LLM (Anthropic Claude or OpenAI GPT).
 
@@ -7,13 +7,13 @@ Fetch posts from your Telegram channels and get an AI-powered digest. Uses your 
 This repository contains a TypeScript command-line tool. Install its dependencies and build it locally:
 
 ```bash
-git clone https://github.com/vlod11/tg-digest.git
-cd tg-digest
+git clone https://github.com/vlod11/telegram-channel-digest.git
+cd telegram-channel-digest
 npm install
 npm run build
 ```
 
-Run the examples below from the repository directory. The npm package currently named `tg-digest` belongs to a different project, so the global npm install command previously listed here does not install this code.
+Run the examples below from the repository directory. This project was previously named `tg-digest`. The npm package with that old name belongs to a different project. This renamed project has not been published to npm.
 
 ## Quick start
 
@@ -24,7 +24,7 @@ Run the examples below from the repository directory. The npm package currently 
 
 ## Privacy and limits
 
-The tool reads channel messages using your Telegram account. A normal digest sends their text to the configured model provider; provider usage may incur charges. The session file grants access to the account, so keep it and your API keys private. A dry run still connects to Telegram and prints the fetched messages.
+The tool reads channel messages using your Telegram account. A normal digest sends their text to the configured model provider; provider usage may incur charges. The session file grants access to the account, so keep it and your API keys private. A dry run still connects to Telegram and prints the fetched messages. The configuration directory keeps its original `tg-digest` name so existing sessions and settings remain usable.
 
 The current implementation examines up to 500 dialogs and fetches up to 100 messages per channel before applying the time window. It can therefore miss channels or older messages in busy channels, and a channel fetch may fail independently.
 
@@ -94,7 +94,7 @@ Environment variables override config file values:
 
 ### CLI flags
 
-CLI flags override both config file and environment variables. See `tg-digest run --help`.
+CLI flags override both config file and environment variables. See `node dist/index.js run --help`.
 
 ## Example output
 

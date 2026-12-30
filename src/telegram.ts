@@ -21,7 +21,7 @@ export interface ChannelMessage {
 export async function createClient(config: TelegramConfig): Promise<TelegramClient> {
   const sessionString = getSessionString();
   if (!sessionString) {
-    console.error(chalk.red("No session found. Run 'tg-digest auth' first."));
+    console.error(chalk.red("No session found. Run the auth command first."));
     process.exit(1);
   }
 
