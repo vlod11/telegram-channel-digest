@@ -18,7 +18,7 @@ export async function runAuth(): Promise<void> {
     output: process.stdout,
   });
 
-  console.log(chalk.bold("\n--- tg-digest: Telegram Authentication ---\n"));
+  console.log(chalk.bold("\n--- telegram-channel-digest: Telegram Authentication ---\n"));
   console.log(chalk.gray("Get your API credentials at https://my.telegram.org\n"));
 
   const apiIdStr = await ask(rl, "Enter your API ID: ");
@@ -63,7 +63,7 @@ export async function runAuth(): Promise<void> {
 
   console.log(chalk.green("\nAuthentication successful!"));
   console.log(chalk.gray(`Session saved to ${CONFIG_DIR}/session`));
-  console.log(chalk.gray("You can now run: tg-digest run\n"));
+  console.log(chalk.gray("Authentication is complete. You can now run the digest command.\n"));
 
   await client.disconnect();
   rl.close();

@@ -1,10 +1,10 @@
 {
-  "name": "tg-digest",
+  "name": "telegram-channel-digest",
   "version": "1.0.0",
   "description": "Fetch posts from your Telegram channels and get an AI-powered digest",
   "main": "dist/index.js",
   "bin": {
-    "tg-digest": "./dist/index.js"
+    "telegram-channel-digest": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc",
